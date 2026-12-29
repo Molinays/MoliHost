@@ -22,6 +22,7 @@ It installs Docker, Wings, the panel and access from your home network, then sho
 - **Left sidebar:** always the same. Your servers, by group, and Administration.
 - **A server's page:** its own menu sits next to the content.
 - **Groups:** use **Organize** on the home page. Everyone sees them, administrators set them.
+- **Plugin ports:** voice chats, Geyser, web maps, Votifier and Plan get their port by themselves when you install them from the catalog. The Network page of each server shows which port each one uses.
 - **Administration:** things that need attention, servers, users, ports, templates, backups, files, system, Java, nodes, activity log, alerts, settings.
 
 ## Versions, plugins and mods

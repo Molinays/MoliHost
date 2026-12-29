@@ -17,6 +17,7 @@ Pannello per server di gioco, bot e siti. Usa Wings come motore e prende il post
 - **Avvisi su Discord:** un messaggio quando un server cade, un aggiornamento finisce, un backup non riesce o il disco si riempie.
 - **Aspetto:** copertine e icone disegnate in otto stili oppure tue, loghi veri, tema chiaro e scuro, sette colori, server accesi in evidenza o solo elenco, icona del pannello a scelta. Il vetro si può spegnere sui computer lenti. Le animazioni si vedono anche con gli effetti di Windows spenti.
 - **Accessi:** permessi per ogni server, due passaggi, chiavi API, registro. Con i due passaggi attivi, SFTP vuole una chiave API al posto della password.
+- **Porte dei plugin:** chat vocali, Geyser, mappe web, Votifier e Plan ricevono la loro porta da soli quando li installi dal catalogo. La pagina Rete di ogni server dice quale usa ognuno.
 - **Database e servizi:** i database nascono raggiungibili solo dagli altri server. I servizi nascono con l'amministratore già creato, così non se li prende il primo che apre la pagina.
 
 ## Backup, file e manutenzione dal pannello
