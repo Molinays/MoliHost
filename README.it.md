@@ -25,7 +25,7 @@ In qualche minuto mette tutto quello che serve, poi scrive l'indirizzo da aprire
 - **Plugin e mod** da Modrinth, Hangar, SpigotMC e CurseForge, senza doppioni né sovrascritture. Chat vocale, mappe web e Geyser ricevono la loro porta da soli.
 - **Giocatori:** inventario, statistiche, progressi, whitelist e ban.
 - **329 voci nel catalogo:** giochi, bot Discord e Telegram, database, siti e servizi.
-- **Si avvia da solo** con il computer, anche dopo un blackout, e riaccende i tuoi server.
+- **Regge i blackout:** ripara mondi e file rovinati, poi riaccende i tuoi server da solo.
 - **Backup automatici** sul disco che scegli, con una seconda copia su un altro.
 - **File, automazioni, permessi per gli amici, avvisi su Discord** e manutenzione del computer.
 

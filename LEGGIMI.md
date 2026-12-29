@@ -76,6 +76,8 @@ Dopo un blackout la linea di casa riceve spesso un indirizzo internet nuovo, e i
 
 ## Dopo un blackout
 
+**Non si rompe niente.** Ogni dieci minuti il pannello mette da parte mondi, giocatori e configurazioni, copiando solo quello che è cambiato. Se il computer si spegne di colpo, controlla i file prima che i server si accendano e rimette a posto quelli rovinati. In un mondo ripara solo i pezzi rotti, così tutto quello che è più nuovo resta. La pagina *Backup* dice cosa ha fatto. Al massimo si perdono gli ultimi minuti. Le copie vanno sul disco dei backup, se non è lo stesso dei server. Per spegnerla: `sudo systemctl disable --now molihost-salva.timer`.
+
 Quando il computer si riaccende riparte tutto da solo: motore, pannello e i server che erano accesi. I server aspettano internet fino a due minuti, perché il router ci mette di più. Se il computer resta spento, cerca nel BIOS *Restore on AC power loss* e mettilo su *Power on*.
 
 ## App per Android

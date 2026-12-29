@@ -68,6 +68,8 @@ Home connections often get a new internet address after a power cut, and then yo
 
 ## After a power cut
 
+**Nothing breaks.** Every ten minutes the panel sets aside worlds, players and settings, copying only what changed. If the computer goes off suddenly, it checks the files before the servers start and puts the damaged ones back. In a world it repairs only the damaged pieces, so everything newer stays. The *Backup* page shows what it did. At most you lose the last few minutes. The copies go on the backup disk, if it isn't the one the servers are on. To turn this off: `sudo systemctl disable --now molihost-salva.timer`.
+
 Everything starts again on its own when the computer turns back on: engine, panel, and the servers that were running. Servers wait up to two minutes for the internet, because routers take longer to start. If the computer itself stays off, look in its BIOS for *Restore on AC power loss* and set it to *Power on*.
 
 ## Android app
