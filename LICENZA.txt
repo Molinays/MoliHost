@@ -1,0 +1,10 @@
+MoliHost, copyright (c) 2026 Molinays. Tutti i diritti riservati.
+
+Puoi scaricarlo, installarlo e usarlo gratis, anche per far giocare altre persone, su quanti computer vuoi.
+
+Non puoi rivenderlo, ripubblicarlo o distribuirne versioni modificate senza permesso scritto.
+
+È fornito così com'è, senza garanzie: chi lo ha scritto non risponde di danni o dati persi.
+Tieni sempre un backup di quello a cui tieni.
+
+Le librerie di altri contenute nel programma restano con la loro licenza: sono elencate in LIBRERIE.txt.
