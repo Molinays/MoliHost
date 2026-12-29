@@ -22,7 +22,7 @@ In qualche minuto mette tutto quello che serve, poi scrive l'indirizzo da aprire
 ## Cosa fa
 
 - **Minecraft per intero:** Paper, Purpur, Folia, Fabric, Forge, NeoForge, Vanilla e Velocity, con la versione di Java giusta. Se un aggiornamento non parte, torna tutto com'era.
-- **Plugin e mod** da Modrinth, Hangar, SpigotMC e CurseForge, senza doppioni né sovrascritture.
+- **Plugin e mod** da Modrinth, Hangar, SpigotMC e CurseForge, senza doppioni né sovrascritture. Chat vocale, mappe web e Geyser ricevono la loro porta da soli.
 - **Giocatori:** inventario, statistiche, progressi, whitelist e ban.
 - **329 voci nel catalogo:** giochi, bot Discord e Telegram, database, siti e servizi.
 - **Backup automatici** sul disco che scegli, con una seconda copia su un altro.

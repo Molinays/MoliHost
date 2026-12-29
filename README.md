@@ -22,7 +22,7 @@ In a few minutes it sets up everything it needs, then shows the address to open 
 ## What it does
 
 - **All of Minecraft:** Paper, Purpur, Folia, Fabric, Forge, NeoForge, Vanilla and Velocity, each with the right Java version. If an update doesn't start, everything goes back to how it was.
-- **Plugins and mods** from Modrinth, Hangar, SpigotMC and CurseForge, without duplicates or overwritten files.
+- **Plugins and mods** from Modrinth, Hangar, SpigotMC and CurseForge, without duplicates or overwritten files. Voice chat, web maps and Geyser get their port by themselves.
 - **Players:** inventory, stats, advancements, whitelist and bans.
 - **329 entries in the catalog:** games, Discord and Telegram bots, databases, websites and services.
 - **Automatic backups** on the disk you choose, with a second copy on another one.
