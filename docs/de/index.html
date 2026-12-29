@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoliHost, deine Server auf dem PC zu Hause</title>
+<meta name="description" content="MoliHost macht aus einem Linux-PC den Ort, an dem deine Spielserver, Bots und Websites laufen. Kostenlos, in sechs Sprachen, mit einem Befehl installiert.">
+<meta name="theme-color" content="#19191b">
+<link rel="canonical" href="https://molinays.github.io/MoliHost/de/"> <link rel="alternate" hreflang="en" href="https://molinays.github.io/MoliHost/">
+<link rel="alternate" hreflang="it" href="https://molinays.github.io/MoliHost/it/">
+<link rel="alternate" hreflang="es" href="https://molinays.github.io/MoliHost/es/">
+<link rel="alternate" hreflang="fr" href="https://molinays.github.io/MoliHost/fr/">
+<link rel="alternate" hreflang="de" href="https://molinays.github.io/MoliHost/de/">
+<link rel="alternate" hreflang="pt" href="https://molinays.github.io/MoliHost/pt/">
+<link rel="alternate" hreflang="x-default" href="https://molinays.github.io/MoliHost/"> <meta property="og:type" content="website"><meta property="og:title" content="MoliHost, deine Server auf dem PC zu Hause"><meta property="og:description" content="Deine Spielserver, Bots und Websites auf dem PC bei dir zu Hause. Du steuerst sie im Browser oder vom Handy."><meta property="og:url" content="https://molinays.github.io/MoliHost/de/"><meta property="og:image" content="https://molinays.github.io/MoliHost/img/anteprima.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/icona.svg" type="image/svg+xml">
+<link rel="preload" href="../font/plex.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../stile.css?v=1.3.0">
+</head>
+<body>
+<a class="salta" href="#dentro">Zum Inhalt springen</a>
+<header class="vetro barra">
+  <a class="marchio" href="#" aria-label="MoliHost, Startseite"><svg viewBox="5 5 22 22" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M6 8h20v16h-3.500v-4.500a2.250 2.250 0 0 0-4.500 0V24h-4v-4.500a2.250 2.250 0 0 0-4.500 0V24H6z"/></svg>MoliHost</a>
+  <nav aria-label="Abschnitte"><a href="#dentro">Einblick</a><a href="#computer">Mehrere PCs</a><a href="#telefono">Handy</a><a href="#installa">Installieren</a></nav>
+  <button class="moto" type="button" aria-pressed="true">Animationen</button>
+  <details class="lingue"><summary aria-label="Sprache">Deutsch</summary><div class="vetro"><a href="../" lang="en" hreflang="en">English</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../de/" lang="de" hreflang="de" aria-current="page">Deutsch</a><a href="../pt/" lang="pt" hreflang="pt">Português</a></div></details>
+</header>
+
+<main>
+<section class="apertura" aria-labelledby="titolo">
+  <div class="luci" aria-hidden="true"><i></i><i></i></div>
+  <h1 id="titolo">Deine Server auf dem PC bei dir zu Hause</h1>
+  <p class="sotto">MoliHost macht aus einem Linux-Computer den Ort, an dem Spielserver, Bots und Websites laufen. Du steuerst sie im Browser oder vom Handy, kostenlos.</p>
+  <p class="azioni"><a class="tasto" href="#installa">Installieren</a><a class="tasto due" href="https://github.com/Molinays/MoliHost/releases/latest/download/MoliHost.apk">Android-App</a></p>
+  <div class="pannello vetro" id="prova" data-stato="acceso" aria-label="Ein Testpanel: Drück die Knöpfe und schreib in die Konsole">
+    <aside><p class="marchio"><svg viewBox="5 5 22 22" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8h20v16h-3.500v-4.500a2.250 2.250 0 0 0-4.500 0V24h-4v-4.500a2.250 2.250 0 0 0-4.500 0V24H6z"/></svg>MoliHost</p><p class="gruppo">Mein Netzwerk</p><div id="p-lista"></div></aside>
+    <div class="p-corpo">
+      <div class="p-testa"><span class="tessera" id="p-icona"></span><div><b id="p-nome">Survival</b><p><i class="spia"></i><span id="p-stato">Läuft, 3 von 20</span></p></div><div class="p-tasti"><button type="button" id="p-riavvia">Neu starten</button><button type="button" id="p-potenza">Stoppen</button></div></div>
+      <div class="p-griglia"><div class="p-console"><div id="p-righe" role="log" aria-live="off"></div><form id="p-form"><span aria-hidden="true">&gt;</span><input id="p-comando" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Gib einen Befehl ein, zum Beispiel list" aria-label="Befehl"></form></div>
+        <div class="p-dati"><div><p>CPU <b id="p-cpu">14%</b></p><canvas id="g-cpu" height="58"></canvas></div><div><p>Speicher <b id="p-ram">2,1 GB</b></p><canvas id="g-ram" height="58"></canvas></div><p class="p-gente" id="p-gente"></p></div></div>
+    </div>
+  </div>
+  <p class="nota">Das ist eine Testkopie und läuft komplett auf dieser Seite: Klick ruhig drauflos.</p>
+</section>
+
+<section class="finestra" id="dentro" aria-labelledby="t-dentro">
+  <div class="testa"><h2 id="t-dentro">So sieht es innen aus</h2><p>Echte Screenshots aus einem Testpanel.</p></div>
+  <div class="linguette vetro" role="tablist" aria-label="Screenshots">
+    <button role="tab" id="l-server" aria-controls="foto" aria-selected="true" data-foto="server" data-testo="Alle Server auf einer Seite, in Gruppen: welcher läuft, wie viel Speicher er braucht und wer gerade spielt.">Server</button><button role="tab" id="l-console" aria-controls="foto" aria-selected="false" tabindex="-1" data-foto="console" data-testo="Die Konsole in Echtzeit. Beendet sich der Server, erklärt das Panel warum und schlägt eine Lösung vor.">Konsole</button><button role="tab" id="l-giocatore" aria-controls="foto" aria-selected="false" tabindex="-1" data-foto="giocatore" data-testo="Von jedem Spieler siehst du Inventar, Endertruhe, Gesundheit, Position und Statistiken.">Spieler</button><button role="tab" id="l-catalogo" aria-controls="foto" aria-selected="false" tabindex="-1" data-foto="catalogo" data-testo="Plugins und Mods von Modrinth, Hangar, SpigotMC und CurseForge, Abhängigkeiten schon gelöst.">Plugins</button><button role="tab" id="l-aspetto" aria-controls="foto" aria-selected="false" tabindex="-1" data-foto="aspetto" data-testo="Eigens gezeichnete Titelbilder und Symbole in acht Stilen. Oder deine eigenen Bilder.">Aussehen</button>
+  </div>
+  <figure class="cornice vetro" id="foto" role="tabpanel" aria-labelledby="l-server"><img src="../img/server.webp" width="1600" height="1000" alt="Screenshot des Panels: Liste der Server"><figcaption id="didascalia">Alle Server auf einer Seite, in Gruppen: welcher läuft, wie viel Speicher er braucht und wer gerade spielt.</figcaption></figure>
+</section>
+
+<section class="cose" aria-labelledby="t-cose">
+  <h2 id="t-cose">Was du damit machst</h2>
+  <div class="elenco">
+    <article><span class="tessera" data-icona="erba:smeraldo"></span><div><h3>Minecraft komplett</h3><p>Paper, Purpur, Folia, Fabric, Forge, NeoForge, Vanilla und Velocity, jeweils mit der richtigen Java-Version. Server verbindest du mit einem Klick.</p></div></article>
+    <article><span class="tessera" data-icona="scudo:lapis"></span><div><h3>Updates ohne Angst</h3><p>Erst das Backup, dann das Update und die Prüfung, ob der Server startet. Startet er nicht, wird alles wie vorher. Testen geht auch an einer Kopie.</p></div></article>
+    <article><span class="tessera" data-icona="diamante:ametista"></span><div><h3>Plugins und Mods ohne Dubletten</h3><p>Erkannt am Inhalt der Datei, nicht am Namen. Was du entfernst, wird aufbewahrt und lässt sich mit einem Klick zurückholen.</p></div></article>
+    <article><span class="tessera" data-icona="database:lanterna"></span><div><h3>Backups, die von selbst laufen</h3><p>Du entscheidest, wie oft, wie viele und auf welcher Festplatte. Auf Wunsch mit einer zweiten Kopie auf einer anderen.</p></div></article>
+    <article><span class="tessera" data-icona="robot:diamante"></span><div><h3>Nicht nur Spiele</h3><p>329 Einträge im Katalog: 200 Spiele, Discord- und Telegram-Bots, Datenbanken, Websites, Dienste. Oder dein eigenes Programm aus Git.</p></div></article>
+    <article><span class="tessera" data-icona="casa:redstone"></span><div><h3>Freunde dürfen, was du erlaubst</h3><p>Für jeden eigene Rechte, Server für Server. Ein Protokoll hält fest, wer was getan hat.</p></div></article>
+  </div>
+</section>
+
+<section class="gusti" aria-labelledby="t-gusti">
+  <div class="testa"><h2 id="t-gusti">Acht Stile für Titelbilder und Symbole</h2><p>Jeder Server hat seine Landschaft und sein Symbol. Wähle, wie sie gezeichnet sind, einzeln oder für alle zusammen.</p></div>
+  <div class="mostra" id="mostra"></div>
+</section>
+
+<section class="flotta" id="computer" aria-labelledby="t-flotta">
+  <div class="testa"><h2 id="t-flotta">Ein Panel, viele Computer</h2><p>Speicher voll? Verbinde einen weiteren PC im selben Netzwerk: Er heißt Node. Beim Erstellen eines Servers wählst du, wohin er kommt, und nutzt weiter dieselbe Seite.</p><p class="piccolo">Ein Server liegt nur auf einem Computer: Zwei PCs addieren sich nicht. Ist ein Node aus, stehen nur seine Server still.</p><button class="tasto" id="aggiungi" type="button">Computer hinzufügen</button></div>
+  <div class="mappa" id="mappa"><svg id="fili" aria-hidden="true"></svg>
+    <div class="molo vetro capo"><span class="tessera" data-icona="bussola:lanterna"></span><b>Das Panel</b><small>Die Seite, die du öffnest</small></div>
+    <div class="navi" id="navi"><div class="molo vetro"><span class="tessera" data-icona="rete:lapis"></span><b>PC zu Hause</b><small>Proxy, Lobby, Survival</small></div><div class="molo vetro"><span class="tessera" data-icona="joypad:ametista"></span><b>PC im Wohnzimmer</b><small>Valheim</small></div></div></div>
+</section>
+
+<section class="tasca" id="telefono" aria-labelledby="t-tasca">
+  <div class="telefoni"><div class="telefono"><img src="../img/tel-server.webp" width="780" height="1600" alt="Die App auf dem Handy: Liste der Server" loading="lazy"></div><div class="telefono"><img src="../img/tel-console.webp" width="780" height="1600" alt="Die App auf dem Handy: Konsole eines Servers" loading="lazy"></div></div>
+  <div class="testa"><h2 id="t-tasca">Der Server in der Tasche</h2><p>Die Android-App ist 2 MB groß. Ihr Kern ist in Rust geschrieben und hält die Oberfläche im Speicher: Vom Server kommen nur die Daten.</p><ul><li>Zu Hause nutzt sie das lokale Netz, unterwegs das Internet. Das erkennt sie selbst.</li><li>Sie kann beim Öffnen den Fingerabdruck abfragen.</li><li>Von unterwegs kommt nur rein, wer die Anmeldung in zwei Schritten eingeschaltet hat.</li></ul><p><a class="tasto" href="https://github.com/Molinays/MoliHost/releases/latest/download/MoliHost.apk">App herunterladen</a></p><p class="piccolo">Android 10 oder neuer. Sie ist nicht im Play Store, deshalb fragt das Handy nach der Erlaubnis zur Installation.</p></div>
+</section>
+
+<section class="installa" id="installa" aria-labelledby="t-installa">
+  <h2 id="t-installa">So wird installiert</h2>
+  <ol>
+    <li><h3>Führe diese zwei Befehle aus</h3><p>Auf einem Computer mit Ubuntu 22.04, 24.04 oder 26.04 oder mit Debian 12 oder 13. Auch eine virtuelle Maschine geht.</p><div class="comando vetro"><pre><code id="comando">curl -fLO https://github.com/Molinays/MoliHost/releases/latest/download/MoliHost-installa.sh
+sudo bash MoliHost-installa.sh</code></pre><button type="button" class="tasto due" id="copia">Kopieren</button></div></li>
+    <li><h3>Öffne die angezeigte Adresse</h3><p>In wenigen Minuten richtet es alles Nötige selbst ein. Das Panel antwortet im Heimnetz: Ins Internet öffnet es nichts, bis du es entscheidest.</p></li>
+    <li><h3>Erstelle dein Konto</h3><p>Mit dem Code, der am Ende der Installation steht. Dann wählst du den ersten Server aus dem Katalog.</p></li>
+  </ol>
+  <div class="domande">
+    <details class="vetro"><summary>Welche Sprachen gibt es?</summary><p>Englisch, Italienisch, Spanisch, Französisch, Deutsch und Portugiesisch. Jeder wählt seine eigene im Konto.</p></details>
+    <details class="vetro"><summary>Was kostet es?</summary><p>Nichts. Es ist kostenlos, auch wenn du Server für andere betreibst.</p></details>
+    <details class="vetro"><summary>Läuft es unter Windows?</summary><p>Das Panel läuft auf Linux. Auf einem Windows-PC kommt es in eine virtuelle Maschine mit Ubuntu. Zum Benutzen reicht ein Browser, auf jedem System.</p></details>
+    <details class="vetro"><summary>Ist es Open Source?</summary><p>Nein: Es ist kostenlos, aber der Code ist nicht öffentlich. Die Engine, die die Server betreibt, <a href="https://github.com/pterodactyl/wings">Wings</a>, ist ein offenes Projekt von Pterodactyl.</p></details>
+    <details class="vetro"><summary>Wie wird aktualisiert?</summary><p>Erscheint eine neue Version, meldet das Panel sie und installiert sie mit einem Klick, während die Server laufen. Es nimmt nur signierte Pakete an, und geht etwas schief, kehrt es zur vorherigen Version zurück.</p></details>
+  </div>
+</section>
+</main>
+<footer><p><b>MoliHost 1.3.0</b>, entwickelt von <a href="https://molinays.github.io/">Molinays</a>. <a href="https://github.com/Molinays/MoliHost">GitHub</a>, <a href="https://github.com/Molinays/MoliHost/releases">Versionen</a>, <a href="https://github.com/Molinays/MoliHost/blob/main/LICENSE.txt">Lizenz</a>.</p><p class="piccolo">Kein Produkt von Mojang, Microsoft oder Pterodactyl. Namen und Logos gehören ihren jeweiligen Eigentümern.</p></footer>
+<script type="module" src="../sito.de.js?v=1.3.0"></script>
+</body>
+</html>

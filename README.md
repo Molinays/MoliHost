@@ -1,56 +1,58 @@
 # MoliHost
 
-Un pannello per ospitare a casa server di gioco, bot e siti. Si installa con un comando, si usa dal browser e parla italiano.
+[Italiano](README.it.md)
 
-[![Un porto per i tuoi server](docs/img/anteprima.png)](https://molinays.github.io/MoliHost/)
+A panel for hosting game servers, bots and websites at home. One command to install it, a browser to use it. It speaks English, Italian, Spanish, French, German and Portuguese.
 
-**[Guarda il sito](https://molinays.github.io/MoliHost/)**
+[![Your servers, on the PC you have at home](docs/img/anteprima.png)](https://molinays.github.io/MoliHost/)
 
-## Installarlo
+**[See the website](https://molinays.github.io/MoliHost/)**
 
-Serve un computer con Ubuntu 22.04, 24.04 o 26.04, oppure Debian 12 o 13. Va bene anche una macchina virtuale.
+## Install it
+
+You need a computer with Ubuntu 22.04, 24.04 or 26.04, or Debian 12 or 13. A virtual machine works too.
 
 ```bash
 curl -fLO https://github.com/Molinays/MoliHost/releases/latest/download/MoliHost-installa.sh
 sudo bash MoliHost-installa.sh
 ```
 
-In qualche minuto mette tutto quello che serve, poi scrive l'indirizzo da aprire e il codice per creare il tuo account. Il pannello risponde solo alla rete di casa: a internet non apre niente.
+In a few minutes it sets up everything it needs, then shows the address to open and the code to create your account. The panel only answers on your home network: it opens nothing to the internet.
 
-## Cosa fa
+## What it does
 
-- **Minecraft per intero:** Paper, Purpur, Folia, Fabric, Forge, NeoForge, Vanilla e Velocity, con la versione di Java giusta. Se un aggiornamento non parte, torna tutto com'era.
-- **Plugin e mod** da Modrinth, Hangar, SpigotMC e CurseForge, senza doppioni né sovrascritture.
-- **Giocatori:** inventario, statistiche, progressi, whitelist e ban.
-- **329 voci nel catalogo:** giochi, bot Discord e Telegram, database, siti e servizi.
-- **Backup automatici** sul disco che scegli, con una seconda copia su un altro.
-- **File, automazioni, permessi per gli amici, avvisi su Discord** e manutenzione del computer.
+- **All of Minecraft:** Paper, Purpur, Folia, Fabric, Forge, NeoForge, Vanilla and Velocity, each with the right Java version. If an update doesn't start, everything goes back to how it was.
+- **Plugins and mods** from Modrinth, Hangar, SpigotMC and CurseForge, without duplicates or overwritten files.
+- **Players:** inventory, stats, advancements, whitelist and bans.
+- **329 entries in the catalog:** games, Discord and Telegram bots, databases, websites and services.
+- **Automatic backups** on the disk you choose, with a second copy on another one.
+- **Files, schedules, permissions for friends, Discord alerts** and computer maintenance.
 
-![La pagina dei server](docs/img/server.webp)
+![The servers page](docs/img/server.webp)
 
-![La scheda di un giocatore, con inventario e statistiche](docs/img/giocatore.webp)
+![A player's page, with inventory and stats](docs/img/giocatore.webp)
 
-## Un computer solo o tanti
+## One computer or many
 
-- **Pannello:** la pagina che apri nel browser. Ne basta uno.
-- **Nodo:** un altro computer su cui girano dei server, comandato dallo stesso pannello.
+- **Panel:** the page you open in the browser. One is enough.
+- **Node:** another computer that runs servers, controlled from the same panel.
 
-Quando crei un server scegli su quale computer metterlo. Un server sta su uno solo: due computer non si sommano. Per aggiungere un nodo vai in *Amministrazione, Nodi, Aggiungi un computer* e incolla sull'altro il comando che ti dà. Devono stare nella stessa rete.
+When you create a server you choose which computer it goes on. A server lives on one computer only: two computers don't add up. To add a node, go to *Administration, Nodes, Add a computer* and paste the command it gives you on the other one. They must be on the same network.
 
-## Dal telefono e da fuori casa
+## From your phone and away from home
 
-C'è un'app per Android di 2 MB: [scaricala qui](https://github.com/Molinays/MoliHost/releases/latest/download/MoliHost.apk). Il pannello si può aprire anche a internet, e da lì entra solo chi ha i due passaggi. Come si fa è nella [guida](LEGGIMI.md).
+There's a 2 MB Android app: [download it here](https://github.com/Molinays/MoliHost/releases/latest/download/MoliHost.apk). The panel can also be opened to the internet, and from there only people with two-step login can get in. The [guide](GUIDE.md) explains how.
 
-## Aggiornarlo
+## Update it
 
-Quando esce una versione nuova il pannello lo dice in *Amministrazione, Sistema*. Un clic la installa, con i server accesi. Accetta solo pacchetti firmati, e se la versione nuova non parte rimette quella di prima.
+When a new version is out, the panel says so in *Administration, System*. One click installs it while your servers keep running. It only accepts signed packages, and if the new version doesn't start it puts the previous one back.
 
-Il resto è nella [guida](LEGGIMI.md).
+Everything else is in the [guide](GUIDE.md).
 
-## Con cosa è fatto
+## What it's made with
 
-Il motore che fa girare i server è [Wings](https://github.com/pterodactyl/wings), del progetto Pterodactyl (licenza MIT), scaricato dal suo GitHub durante l'installazione. MoliHost non è un prodotto di Pterodactyl, Mojang o Microsoft. I modelli del catalogo vengono in parte da [Pelican Eggs](https://github.com/pelican-eggs); i loghi appartengono ai rispettivi proprietari e servono solo a riconoscere i programmi (raccolte [Dashboard Icons](https://github.com/homarr-labs/dashboard-icons), [Devicon](https://devicon.dev) e [Simple Icons](https://simpleicons.org)).
+The engine that runs the servers is [Wings](https://github.com/pterodactyl/wings), from the Pterodactyl project (MIT license), downloaded from its GitHub during installation. MoliHost is not a product of Pterodactyl, Mojang or Microsoft. Some of the catalog templates come from [Pelican Eggs](https://github.com/pelican-eggs). Logos belong to their owners and are only used to identify the programs (from [Dashboard Icons](https://github.com/homarr-labs/dashboard-icons), [Devicon](https://devicon.dev) and [Simple Icons](https://simpleicons.org)).
 
-## Licenza
+## License
 
-Gratuito, ma non open source: puoi installarlo e usarlo dove vuoi, non rivenderlo né ripubblicarlo. I dettagli sono in [LICENZA.txt](LICENZA.txt).
+Free, but not open source: you can install and use it wherever you like, but not resell or republish it. Details in [LICENSE.txt](LICENSE.txt).

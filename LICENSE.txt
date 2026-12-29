@@ -1,0 +1,12 @@
+MoliHost, copyright (c) 2026 Molinays. All rights reserved.
+
+You may download, install and use it for free, also to host servers for other people, on as many computers as you like.
+
+You may not resell it, republish it or distribute modified versions without written permission.
+
+It is provided as is, without warranty: the author is not liable for damage or lost data.
+Always keep a backup of anything you care about.
+
+Third-party libraries included in the program keep their own licenses, listed in LIBRERIE.txt.
+
+This is a translation of LICENZA.txt, which prevails if the two differ.

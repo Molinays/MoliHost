@@ -1,6 +1,8 @@
 # MoliHost
 
-Pannello per server di gioco, bot e siti. Usa Wings come motore e prende il posto di Pterodactyl.
+[English](GUIDE.md)
+
+Pannello per server di gioco, bot e siti. Usa Wings come motore e prende il posto di Pterodactyl. Parla inglese, italiano, spagnolo, francese, tedesco e portoghese: ognuno sceglie la sua da Account, e quella di partenza sta in Amministrazione, Impostazioni.
 
 ## Cosa fa
 
@@ -90,7 +92,7 @@ Per tornare indietro: `sudo /opt/molihost/app/deploy/torna-a-pterodactyl.sh`. Pr
 
 Per togliere del tutto Pterodactyl: `sudo /opt/molihost/app/deploy/togli-pterodactyl.sh`. Controlla che non lo usi più nessuno, archivia database e file in `/root/pterodactyl-archivio-…`, poi spegne il suo sito, la coda, PHP, MariaDB e Redis (solo se non servono ad altri). Wings resta: è il motore, quindi **non cancellare** `/etc/pterodactyl` e `/var/lib/pterodactyl`. Per rimetterlo: lo stesso comando con `annulla`.
 
-Da uno script si manda un comando a un server con `sudo molihost comando <server> <testo>`.
+Da uno script si manda un comando a un server con `sudo molihost comando <server> <testo>`. I comandi del terminale hanno anche un nome inglese: `molihost` da solo li elenca.
 
 ## Dove stanno le cose
 
