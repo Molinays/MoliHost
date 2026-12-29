@@ -25,6 +25,7 @@ In a few minutes it sets up everything it needs, then shows the address to open 
 - **Plugins and mods** from Modrinth, Hangar, SpigotMC and CurseForge, without duplicates or overwritten files. Voice chat, web maps and Geyser get their port by themselves.
 - **Players:** inventory, stats, advancements, whitelist and bans.
 - **329 entries in the catalog:** games, Discord and Telegram bots, databases, websites and services.
+- **Starts by itself** with the computer, even after a power cut, and turns your servers back on.
 - **Automatic backups** on the disk you choose, with a second copy on another one.
 - **Files, schedules, permissions for friends, Discord alerts** and computer maintenance.
 

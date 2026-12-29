@@ -70,6 +70,14 @@ Il pannello risponde solo alla rete di casa finché non lo apri. Servono un nome
 
 Da fuori entra solo chi ha i due passaggi, le chiavi API non valgono, e i file del computer, i dischi, il riavvio e gli aggiornamenti restano comandabili solo da casa (si cambia in Amministrazione, Impostazioni). Per richiudere: `sudo molihost-fuori chiudi`.
 
+### Se cambia l'indirizzo di casa
+
+Dopo un blackout la linea di casa riceve spesso un indirizzo internet nuovo, e il tuo nome punta al vuoto. Il pannello se ne accorge e lo dice in *Amministrazione, Panoramica*. In *Impostazioni, Nome di casa* puoi lasciargli aggiornare il nome da solo, con No-IP, DuckDNS o Dynu.
+
+## Dopo un blackout
+
+Quando il computer si riaccende riparte tutto da solo: motore, pannello e i server che erano accesi. I server aspettano internet fino a due minuti, perché il router ci mette di più. Se il computer resta spento, cerca nel BIOS *Restore on AC power loss* e mettilo su *Power on*.
+
 ## App per Android
 Si scarica da Account, App per Android. In casa usa la rete locale, fuori l'indirizzo pubblico. La prima volta in casa chiede se ti fidi del certificato di questo computer: poi accetta solo quello. Serve Android 10 o più recente.
 

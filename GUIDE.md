@@ -62,6 +62,14 @@ The panel only answers on your home network until you open it. You need a name t
 
 From outside, only people with two-step login can get in, API keys don't work, and the computer's files, disks, restart and updates can only be controlled from home (you can change this in Administration, Settings). To close it again: `sudo molihost-remote close`.
 
+### If your home address changes
+
+Home connections often get a new internet address after a power cut, and then your name points nowhere. The panel notices and says so in *Administration, Overview*. In *Settings, Home address name* you can let it update the name by itself, with No-IP, DuckDNS or Dynu.
+
+## After a power cut
+
+Everything starts again on its own when the computer turns back on: engine, panel, and the servers that were running. Servers wait up to two minutes for the internet, because routers take longer to start. If the computer itself stays off, look in its BIOS for *Restore on AC power loss* and set it to *Power on*.
+
 ## Android app
 
 Download it from Account, Android app. At home it uses the local network, elsewhere the public address. The first time at home it asks whether you trust this computer's certificate, then accepts only that one. It needs Android 10 or newer.
