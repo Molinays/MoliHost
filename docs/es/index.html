@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MoliHost, tus servidores en el PC de casa</title>
-<meta name="description" content="MoliHost convierte un PC con Linux en el sitio donde se ejecutan tus servidores de juego, bots y webs. Gratis, en seis idiomas y se instala con un comando.">
+<title>MoliHost, aloja lo que quieras en el PC de casa</title>
+<meta name="description" content="MoliHost convierte un PC con Linux en el sitio donde funcionan juegos, bots, webs, bases de datos y los programas que escribes tú. Gratis, en seis idiomas, se instala con un comando.">
 <meta name="theme-color" content="#19191b">
 <link rel="canonical" href="https://molinays.github.io/MoliHost/es/"> <link rel="alternate" hreflang="en" href="https://molinays.github.io/MoliHost/">
 <link rel="alternate" hreflang="it" href="https://molinays.github.io/MoliHost/it/">
@@ -12,16 +12,16 @@
 <link rel="alternate" hreflang="fr" href="https://molinays.github.io/MoliHost/fr/">
 <link rel="alternate" hreflang="de" href="https://molinays.github.io/MoliHost/de/">
 <link rel="alternate" hreflang="pt" href="https://molinays.github.io/MoliHost/pt/">
-<link rel="alternate" hreflang="x-default" href="https://molinays.github.io/MoliHost/"> <meta property="og:type" content="website"><meta property="og:title" content="MoliHost, tus servidores en el PC de casa"><meta property="og:description" content="Tus servidores de juego, bots y webs en el PC que tienes en casa. Los controlas desde el navegador o el teléfono."><meta property="og:url" content="https://molinays.github.io/MoliHost/es/"><meta property="og:image" content="https://molinays.github.io/MoliHost/img/anteprima.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="x-default" href="https://molinays.github.io/MoliHost/"> <meta property="og:type" content="website"><meta property="og:title" content="MoliHost, aloja lo que quieras en el PC de casa"><meta property="og:description" content="Juegos, bots, webs, bases de datos y programas tuyos en el PC que tienes en casa. Los controlas desde el navegador o el móvil."><meta property="og:url" content="https://molinays.github.io/MoliHost/es/"><meta property="og:image" content="https://molinays.github.io/MoliHost/img/anteprima.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../img/icona.svg" type="image/svg+xml">
 <link rel="preload" href="../font/plex.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../stile.css?v=1.5.0">
 </head>
 <body>
-<a class="salta" href="#dentro">Ir al contenido</a>
+<a class="salta" href="#catalogo">Ir al contenido</a>
 <header class="vetro barra">
   <a class="marchio" href="#" aria-label="MoliHost, inicio"><svg viewBox="5 5 22 22" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M6 8h20v16h-3.500v-4.500a2.250 2.250 0 0 0-4.500 0V24h-4v-4.500a2.250 2.250 0 0 0-4.500 0V24H6z"/></svg>MoliHost</a>
-  <nav aria-label="Secciones"><a href="#dentro">Por dentro</a><a href="#computer">Más equipos</a><a href="#telefono">Teléfono</a><a href="#installa">Instalar</a></nav>
+  <nav aria-label="Secciones"><a href="#catalogo">Catálogo</a><a href="#dentro">Por dentro</a><a href="#computer">Más equipos</a><a href="#telefono">Teléfono</a><a href="#installa">Instalar</a></nav>
   <button class="moto" type="button" aria-pressed="true">Animaciones</button>
   <details class="lingue"><summary aria-label="Idioma">Español</summary><div class="vetro"><a href="../" lang="en" hreflang="en">English</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../es/" lang="es" hreflang="es" aria-current="page">Español</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../pt/" lang="pt" hreflang="pt">Português</a></div></details>
 </header>
@@ -29,37 +29,47 @@
 <main>
 <section class="apertura" aria-labelledby="titolo">
   <div class="luci" aria-hidden="true"><i></i><i></i></div>
-  <h1 id="titolo">Tus servidores, en el PC que tienes en casa</h1>
-  <p class="sotto">MoliHost convierte un equipo con Linux en el sitio donde se ejecutan servidores de juego, bots y webs. Los controlas desde el navegador o el teléfono, gratis.</p>
+  <h1 id="titolo">Aloja lo que quieras, en el PC que tienes en casa</h1>
+  <p class="sotto">Un servidor de juego, el bot de tu Discord, una web, una base de datos, el programa que escribiste ayer. MoliHost los hace funcionar todos en un ordenador con Linux, y tú los controlas desde el navegador o el móvil. Gratis.</p>
   <p class="azioni"><a class="tasto" href="#installa">Instalar</a><a class="tasto due" href="https://github.com/Molinays/MoliHost/releases/latest/download/MoliHost.apk">App para Android</a></p>
   <div class="pannello vetro" id="prova" data-stato="acceso" aria-label="Un panel de prueba: pulsa los botones y escribe en la consola">
-    <aside><p class="marchio"><svg viewBox="5 5 22 22" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8h20v16h-3.500v-4.500a2.250 2.250 0 0 0-4.500 0V24h-4v-4.500a2.250 2.250 0 0 0-4.500 0V24H6z"/></svg>MoliHost</p><p class="gruppo">Mi red</p><div id="p-lista"></div></aside>
+    <aside><p class="marchio"><svg viewBox="5 5 22 22" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8h20v16h-3.500v-4.500a2.250 2.250 0 0 0-4.500 0V24h-4v-4.500a2.250 2.250 0 0 0-4.500 0V24H6z"/></svg>MoliHost</p><p class="gruppo">Todo encendido en casa</p><div id="p-lista"></div></aside>
     <div class="p-corpo">
-      <div class="p-testa"><span class="tessera" id="p-icona"></span><div><b id="p-nome">Survival</b><p><i class="spia"></i><span id="p-stato">Encendido, 3 de 20</span></p></div><div class="p-tasti"><button type="button" id="p-riavvia">Reiniciar</button><button type="button" id="p-potenza">Apagar</button></div></div>
-      <div class="p-griglia"><div class="p-console"><div id="p-righe" role="log" aria-live="off"></div><form id="p-form"><span aria-hidden="true">&gt;</span><input id="p-comando" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Escribe un comando, por ejemplo list" aria-label="Comando"></form></div>
-        <div class="p-dati"><div><p>CPU <b id="p-cpu">14%</b></p><canvas id="g-cpu" height="58"></canvas></div><div><p>Memoria <b id="p-ram">2,1 GB</b></p><canvas id="g-ram" height="58"></canvas></div><p class="p-gente" id="p-gente"></p></div></div>
+      <div class="p-testa"><span class="tessera" id="p-icona"></span><div><b id="p-nome">Bot de Discord</b><p><i class="spia"></i><span id="p-stato">Encendido</span></p></div><div class="p-tasti"><button type="button" id="p-riavvia">Reiniciar</button><button type="button" id="p-potenza">Apagar</button></div></div>
+      <div class="p-griglia"><div class="p-console"><div id="p-righe" role="log" aria-live="off"></div><form id="p-form"><span aria-hidden="true">&gt;</span><input id="p-comando" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Escribe un comando, por ejemplo help" aria-label="Comando"></form></div>
+        <div class="p-dati"><div><p>CPU <b id="p-cpu">14%</b></p><canvas id="g-cpu" height="58"></canvas></div><div><p>Memoria <b id="p-ram">180 MB</b></p><canvas id="g-ram" height="58"></canvas></div><p class="p-gente" id="p-gente"></p></div></div>
     </div>
   </div>
   <p class="nota">Es una copia de prueba y funciona entera en esta página: pulsa sin miedo.</p>
 </section>
 
+<section class="catalogo" id="catalogo" aria-labelledby="t-catalogo">
+  <div class="testa"><h2 id="t-catalogo">Busca lo que necesitas</h2><p>Es el catálogo real del panel: 329 juegos y programas. Eliges uno y él lo descarga y lo prepara.</p></div>
+  <div class="cerca vetro"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="c-cerca" type="search" autocomplete="off" spellcheck="false" placeholder="Prueba con Valheim, WordPress o Python" aria-label="Buscar en el catálogo"></div>
+  <div class="generi" id="c-generi" role="group" aria-label="Categorías"></div>
+  <ul class="voci" id="c-voci"></ul>
+  <p class="c-fondo"><span id="c-conta" role="status"></span><button type="button" class="tasto due" id="c-altre" hidden>Mostrar todo</button></p>
+</section>
+
 <section class="finestra" id="dentro" aria-labelledby="t-dentro">
   <div class="testa"><h2 id="t-dentro">Cómo es por dentro</h2><p>Son capturas reales, tomadas de un panel de prueba.</p></div>
   <div class="linguette vetro" role="tablist" aria-label="Capturas">
-    <button role="tab" id="l-server" aria-controls="foto" aria-selected="true" data-foto="server" data-testo="Todos los servidores en una página, repartidos en grupos: cuál está encendido, cuánta memoria usa y quién está jugando.">Servidores</button><button role="tab" id="l-console" aria-controls="foto" aria-selected="false" tabindex="-1" data-foto="console" data-testo="La consola en tiempo real. Si el servidor se cierra, el panel explica por qué y propone cómo arreglarlo.">Consola</button><button role="tab" id="l-giocatore" aria-controls="foto" aria-selected="false" tabindex="-1" data-foto="giocatore" data-testo="De cada jugador ves inventario, cofre de Ender, salud, posición y estadísticas.">Jugadores</button><button role="tab" id="l-catalogo" aria-controls="foto" aria-selected="false" tabindex="-1" data-foto="catalogo" data-testo="Plugins y mods de Modrinth, Hangar, SpigotMC y CurseForge, con las dependencias ya resueltas.">Plugins</button><button role="tab" id="l-aspetto" aria-controls="foto" aria-selected="false" tabindex="-1" data-foto="aspetto" data-testo="Portadas e iconos dibujados a propósito, en ocho estilos. O tus propias imágenes.">Apariencia</button>
+    <button role="tab" id="l-server" aria-controls="foto" aria-selected="true" data-foto="server" data-testo="Juegos, bots y webs en una sola página, en los grupos que tú quieras: qué está encendido y cuánta memoria usa.">Servidores</button><button role="tab" id="l-console" aria-controls="foto" aria-selected="false" tabindex="-1" data-foto="console" data-testo="La consola en tiempo real, aquí de un bot de Discord. Si el programa se cierra, el panel intenta explicarte por qué.">Consola</button><button role="tab" id="l-file" aria-controls="foto" aria-selected="false" tabindex="-1" data-foto="file" data-testo="Los archivos se modifican desde el navegador. Para los grandes está el SFTP.">Archivos</button><button role="tab" id="l-backup" aria-controls="foto" aria-selected="false" tabindex="-1" data-foto="backup" data-testo="Copias de seguridad de todo, a la hora y en el disco que tú elijas.">Copias</button><button role="tab" id="l-giocatore" aria-controls="foto" aria-selected="false" tabindex="-1" data-foto="giocatore" data-testo="Para Minecraft hay algo más: de cada jugador ves inventario, salud, posición y estadísticas.">Minecraft</button><button role="tab" id="l-aspetto" aria-controls="foto" aria-selected="false" tabindex="-1" data-foto="aspetto" data-testo="Portadas e iconos dibujados a propósito, en ocho estilos. O tus propias imágenes.">Apariencia</button>
   </div>
-  <figure class="cornice vetro" id="foto" role="tabpanel" aria-labelledby="l-server"><img src="../img/server.webp" width="1600" height="1000" alt="Captura del panel: lista de servidores"><figcaption id="didascalia">Todos los servidores en una página, repartidos en grupos: cuál está encendido, cuánta memoria usa y quién está jugando.</figcaption></figure>
+  <figure class="cornice vetro" id="foto" role="tabpanel" aria-labelledby="l-server"><img src="../img/server.webp" width="1600" height="1000" alt="Captura del panel: lista de servidores"><figcaption id="didascalia">Juegos, bots y webs en una sola página, en los grupos que tú quieras: qué está encendido y cuánta memoria usa.</figcaption></figure>
 </section>
 
 <section class="cose" aria-labelledby="t-cose">
   <h2 id="t-cose">Qué puedes hacer</h2>
   <div class="elenco">
-    <article><span class="tessera" data-icona="erba:smeraldo"></span><div><h3>Minecraft al completo</h3><p>Paper, Purpur, Folia, Fabric, Forge, NeoForge, Vanilla y Velocity, cada uno con la versión de Java adecuada. Conectas los servidores entre sí con un clic.</p></div></article>
-    <article><span class="tessera" data-icona="scudo:lapis"></span><div><h3>Actualiza sin miedo</h3><p>Primero hace la copia de seguridad, luego actualiza y comprueba que el servidor arranque. Si no arranca, lo deja todo como estaba. También puede probar en una copia.</p></div></article>
-    <article><span class="tessera" data-icona="diamante:ametista"></span><div><h3>Plugins y mods sin complicaciones</h3><p>Sin duplicados, y lo que quitas vuelve con un clic. El chat de voz, los mapas web y Geyser reciben su puerto solos.</p></div></article>
+    <article><span class="tessera" data-icona="codice:lapis"></span><div><h3>El programa que has escrito tú</h3><p>Node.js, Python, Go, Rust, PHP, Java y otros siete lenguajes. Subes los archivos o pones la dirección del proyecto en Git, y arranca.</p></div></article>
+    <article><span class="tessera" data-icona="joypad:ametista"></span><div><h3>El juego de esta noche</h3><p>200 juegos, de Valheim a Counter-Strike 2. Eliges el que quieras, das la dirección a tus amigos y a jugar.</p></div></article>
+    <article><span class="tessera" data-icona="robot:diamante"></span><div><h3>Bots siempre despiertos</h3><p>Discord, Telegram y Twitch. Si el bot falla, vuelve a arrancar, y la consola te dice qué ha pasado.</p></div></article>
+    <article><span class="tessera" data-icona="pianeta:smeraldo"></span><div><h3>Webs, bases de datos y servicios</h3><p>WordPress, webs estáticas, PostgreSQL, MySQL, Redis, n8n. Una web también puede usar una carpeta que ya está en otro disco.</p></div></article>
     <article><span class="tessera" data-icona="database:lanterna"></span><div><h3>Copias de seguridad que se hacen solas</h3><p>Tú decides cada cuánto, cuántas conservar y en qué disco. Con una segunda copia en otro disco, si la quieres.</p></div></article>
-    <article><span class="tessera" data-icona="robot:diamante"></span><div><h3>No solo juegos</h3><p>329 entradas en el catálogo: 200 juegos, bots de Discord y Telegram, bases de datos, webs, servicios. O tu propio programa, desde Git.</p></div></article>
+    <article><span class="tessera" data-icona="scudo:lapis"></span><div><h3>Si se va la luz</h3><p>Al volver a encenderse comprueba los archivos, repara los dañados y pone en marcha lo que estaba encendido.</p></div></article>
     <article><span class="tessera" data-icona="casa:redstone"></span><div><h3>Tus amigos hacen lo que tú digas</h3><p>Cada uno con sus permisos, servidor por servidor. Un registro de actividad anota quién hizo qué.</p></div></article>
+    <article><span class="tessera" data-icona="erba:smeraldo"></span><div><h3>Minecraft, con algo más</h3><p>Plugins y mods desde el catálogo, la versión de Java correcta y actualizaciones que se deshacen solas si el servidor no arranca.</p></div></article>
   </div>
 </section>
 
@@ -72,12 +82,12 @@
   <div class="testa"><h2 id="t-flotta">Un panel, muchos equipos</h2><p>¿Se queda sin memoria? Conecta otro PC de la misma red: se llama nodo. Al crear un servidor eliges dónde ponerlo y sigues usando la misma página.</p><p class="piccolo">Un servidor está en un solo equipo: dos PC no se suman. Si un nodo está apagado, solo se detienen sus servidores.</p><button class="tasto" id="aggiungi" type="button">Añadir un equipo</button></div>
   <div class="mappa" id="mappa"><svg id="fili" aria-hidden="true"></svg>
     <div class="molo vetro capo"><span class="tessera" data-icona="bussola:lanterna"></span><b>El panel</b><small>La página que abres</small></div>
-    <div class="navi" id="navi"><div class="molo vetro"><span class="tessera" data-icona="rete:lapis"></span><b>PC de casa</b><small>Proxy, Lobby, Survival</small></div><div class="molo vetro"><span class="tessera" data-icona="joypad:ametista"></span><b>PC del salón</b><small>Valheim</small></div></div></div>
+    <div class="navi" id="navi"><div class="molo vetro"><span class="tessera" data-icona="rete:lapis"></span><b>PC de casa</b><small>Web, base de datos, bot</small></div><div class="molo vetro"><span class="tessera" data-icona="joypad:ametista"></span><b>PC del salón</b><small>Valheim, Minecraft</small></div></div></div>
 </section>
 
 <section class="tasca" id="telefono" aria-labelledby="t-tasca">
   <div class="telefoni"><div class="telefono"><img src="../img/tel-server.webp" width="780" height="1600" alt="La app en el teléfono: lista de servidores" loading="lazy"></div><div class="telefono"><img src="../img/tel-console.webp" width="780" height="1600" alt="La app en el teléfono: la consola de un servidor" loading="lazy"></div></div>
-  <div class="testa"><h2 id="t-tasca">El servidor en el bolsillo</h2><p>La app para Android pesa 2 MB. El núcleo está escrito en Rust y guarda la interfaz en memoria: del servidor solo llegan los datos.</p><ul><li>En casa usa la red local y fuera va por internet. Lo detecta sola.</li><li>Puede pedir la huella al abrirla.</li><li>Desde fuera solo entra quien activó la verificación en dos pasos.</li></ul><p><a class="tasto" href="https://github.com/Molinays/MoliHost/releases/latest/download/MoliHost.apk">Descargar la app</a></p><p class="piccolo">Android 10 o posterior. No está en Play Store, así que el teléfono pide permitir la instalación.</p></div>
+  <div class="testa"><h2 id="t-tasca">Todo en el bolsillo</h2><p>La app para Android pesa 2 MB. El núcleo está escrito en Rust y guarda la interfaz en memoria: del servidor solo llegan los datos.</p><ul><li>En casa usa la red local y fuera va por internet. Lo detecta sola.</li><li>Puede pedir la huella al abrirla.</li><li>Desde fuera solo entra quien activó la verificación en dos pasos.</li></ul><p><a class="tasto" href="https://github.com/Molinays/MoliHost/releases/latest/download/MoliHost.apk">Descargar la app</a></p><p class="piccolo">Android 10 o posterior. No está en Play Store, así que el teléfono pide permitir la instalación.</p></div>
 </section>
 
 <section class="installa" id="installa" aria-labelledby="t-installa">
@@ -86,15 +96,16 @@
     <li><h3>Ejecuta estos dos comandos</h3><p>En un equipo con Ubuntu 22.04, 24.04 o 26.04, o con Debian 12 o 13. También sirve una máquina virtual.</p><div class="comando vetro"><pre><code id="comando">curl -fLO https://github.com/Molinays/MoliHost/releases/latest/download/MoliHost-installa.sh
 sudo bash MoliHost-installa.sh</code></pre><button type="button" class="tasto due" id="copia">Copiar</button></div></li>
     <li><h3>Abre la dirección que te muestra</h3><p>En pocos minutos instala solo todo lo necesario. El panel responde a la red de casa: no abre nada a internet hasta que tú lo decidas.</p></li>
-    <li><h3>Crea tu cuenta</h3><p>Usas el código que aparece al final de la instalación. Después eliges el primer servidor del catálogo.</p></li>
+    <li><h3>Crea tu cuenta</h3><p>Usas el código que aparece al final de la instalación. Luego eliges en el catálogo lo primero que quieres alojar.</p></li>
   </ol>
   <div class="domande">
+    <details class="vetro"><summary>¿Es solo para juegos?</summary><p>No. Una web, un bot, una base de datos o un programa tuyo se gestionan igual: misma consola, mismos archivos, mismas copias. Si algo no está en el catálogo, lo inicias con «Comando libre».</p></details>
     <details class="vetro"><summary>¿En qué idiomas está?</summary><p>Inglés, italiano, español, francés, alemán y portugués. Cada uno elige el suyo desde su cuenta.</p></details>
     <details class="vetro"><summary>¿Cuánto cuesta?</summary><p>Nada. Es gratis, aunque alojes servidores para otros.</p></details>
     <details class="vetro"><summary>¿Funciona en Windows?</summary><p>El panel se ejecuta en Linux. En un PC con Windows va dentro de una máquina virtual con Ubuntu. Para usarlo basta un navegador, desde cualquier sistema.</p></details>
     <details class="vetro"><summary>¿Es de código abierto?</summary><p>No: es gratis, pero el código no es público. El motor que ejecuta los servidores, <a href="https://github.com/pterodactyl/wings">Wings</a>, es un proyecto abierto de Pterodactyl.</p></details>
-    <details class="vetro"><summary>¿Tengo que abrir puertos en el router?</summary><p>Sí, el del juego, para que tus amigos entren desde fuera de casa. El chat de voz usa el mismo. Para cada plugin, el panel te dice cuál hace falta.</p></details>
-    <details class="vetro"><summary>¿Y si se va la luz?</summary><p>No se rompe nada. Cuando el ordenador vuelve a encenderse, el panel comprueba los mundos, repara los archivos dañados y luego enciende los servidores que estaban encendidos. Si cambia la dirección de internet de casa te avisa, y puede actualizar tu nombre por sí mismo.</p></details>
+    <details class="vetro"><summary>¿Tengo que abrir puertos en el router?</summary><p>Solo para lo que quieras mostrar fuera de casa: el puerto del juego para los amigos, el de la web para quien la visita. Un bot o una base de datos para ti no lo necesitan.</p></details>
+    <details class="vetro"><summary>¿Y si se va la luz?</summary><p>Cuando el ordenador vuelve a encenderse, el panel comprueba los archivos, repara los dañados y enciende lo que estaba encendido. Como mucho pierdes los últimos minutos. Si cambia la dirección de internet de casa te avisa, y puede actualizar tu nombre por sí mismo.</p></details>
     <details class="vetro"><summary>¿Cómo se actualiza?</summary><p>Cuando sale una versión nueva, el panel lo avisa y la instala con un clic, con los servidores encendidos. Solo acepta paquetes firmados y, si algo va mal, vuelve a la versión anterior.</p></details>
   </div>
 </section>

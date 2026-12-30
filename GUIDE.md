@@ -2,11 +2,11 @@
 
 [Italiano](LEGGIMI.md)
 
-A panel for game servers, bots and websites. It uses Wings as its engine and can replace Pterodactyl.
+A panel for hosting anything at home: games, bots, websites, databases and your own programs. It uses Wings as its engine and can replace Pterodactyl.
 
 ## Languages
 
-English, Italian, Spanish, French, German and Portuguese. Everyone picks their own from Account. The default, also used for the login page, Discord alerts and the terminal, is in Administration, Settings.
+English, Italian, Spanish, French, German and Portuguese. Everyone picks their own from the login page or from Account. The login page and Discord alerts start in the language of the first administrator.
 
 ## Installing it
 

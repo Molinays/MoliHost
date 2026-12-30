@@ -2,9 +2,9 @@
 
 [English](README.md)
 
-Un pannello per ospitare a casa server di gioco, bot e siti. Si installa con un comando, si usa dal browser e parla sei lingue: inglese, italiano, spagnolo, francese, tedesco e portoghese.
+Ospita quello che vuoi su un PC che hai in casa: server di gioco, bot Discord e Telegram, siti, database e i programmi che scrivi tu. Si installa con un comando, si usa dal browser e parla sei lingue: inglese, italiano, spagnolo, francese, tedesco e portoghese.
 
-[![I tuoi server, sul PC che hai in casa](docs/img/it/anteprima.png)](https://molinays.github.io/MoliHost/it/)
+[![Ospita quello che vuoi, sul PC che hai in casa](docs/img/it/anteprima.png)](https://molinays.github.io/MoliHost/it/)
 
 **[Guarda il sito](https://molinays.github.io/MoliHost/it/)**
 
@@ -21,17 +21,17 @@ In qualche minuto mette tutto quello che serve, poi scrive l'indirizzo da aprire
 
 ## Cosa fa
 
-- **Minecraft per intero:** Paper, Purpur, Folia, Fabric, Forge, NeoForge, Vanilla e Velocity, con la versione di Java giusta. Se un aggiornamento non parte, torna tutto com'era.
-- **Plugin e mod** da Modrinth, Hangar, SpigotMC e CurseForge, senza doppioni né sovrascritture. Chat vocale, mappe web e Geyser ricevono la loro porta da soli.
-- **Giocatori:** inventario, statistiche, progressi, whitelist e ban.
-- **329 voci nel catalogo:** giochi, bot Discord e Telegram, database, siti e servizi.
-- **Regge i blackout:** ripara mondi e file rovinati, poi riaccende i tuoi server da solo.
+- **329 voci nel catalogo:** 200 giochi, più bot, siti, database, servizi e chat vocale. Ne scegli una, e il pannello la scarica e la prepara.
+- **I tuoi programmi** in Node.js, Python, Go, Rust, PHP, Java e altri sette linguaggi, caricati a mano o presi da Git.
+- **Una cosa che nel catalogo non c'è?** *Comando libero* avvia qualsiasi programma per Linux.
+- **Regge i blackout:** ripara i file rovinati, poi riaccende da solo quello che era acceso.
 - **Backup automatici** sul disco che scegli, con una seconda copia su un altro.
 - **File, automazioni, permessi per gli amici, avvisi su Discord** e manutenzione del computer.
+- **Qualcosa in più per Minecraft:** ogni tipo di server con la versione di Java giusta, plugin e mod da Modrinth, Hangar, SpigotMC e CurseForge, inventari e statistiche dei giocatori, e aggiornamenti che tornano indietro da soli se il server non parte.
 
 ![La pagina dei server](docs/img/it/server.webp)
 
-![La scheda di un giocatore, con inventario e statistiche](docs/img/it/giocatore.webp)
+![La console di un bot Discord](docs/img/it/console.webp)
 
 ## Un computer solo o tanti
 

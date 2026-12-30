@@ -2,7 +2,7 @@
 
 [English](GUIDE.md)
 
-Pannello per server di gioco, bot e siti. Usa Wings come motore e prende il posto di Pterodactyl. Parla inglese, italiano, spagnolo, francese, tedesco e portoghese: ognuno sceglie la sua da Account, e quella di partenza sta in Amministrazione, Impostazioni.
+Un pannello per ospitare a casa quello che vuoi: giochi, bot, siti, database e i programmi che scrivi tu. Usa Wings come motore e prende il posto di Pterodactyl. Parla inglese, italiano, spagnolo, francese, tedesco e portoghese: ognuno sceglie la sua nella pagina di accesso o da Account. Pagina di accesso e avvisi Discord partono nella lingua del primo amministratore.
 
 ## Cosa fa
 

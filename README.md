@@ -2,9 +2,9 @@
 
 [Italiano](README.it.md)
 
-A panel for hosting game servers, bots and websites at home. One command to install it, a browser to use it. It speaks English, Italian, Spanish, French, German and Portuguese.
+Host anything on a PC you have at home: game servers, Discord and Telegram bots, websites, databases, and the programs you write yourself. One command to install it, a browser to use it. It speaks English, Italian, Spanish, French, German and Portuguese.
 
-[![Your servers, on the PC you have at home](docs/img/anteprima.png)](https://molinays.github.io/MoliHost/)
+[![Host anything, on the PC you have at home](docs/img/anteprima.png)](https://molinays.github.io/MoliHost/)
 
 **[See the website](https://molinays.github.io/MoliHost/)**
 
@@ -21,17 +21,17 @@ In a few minutes it sets up everything it needs, then shows the address to open 
 
 ## What it does
 
-- **All of Minecraft:** Paper, Purpur, Folia, Fabric, Forge, NeoForge, Vanilla and Velocity, each with the right Java version. If an update doesn't start, everything goes back to how it was.
-- **Plugins and mods** from Modrinth, Hangar, SpigotMC and CurseForge, without duplicates or overwritten files. Voice chat, web maps and Geyser get their port by themselves.
-- **Players:** inventory, stats, advancements, whitelist and bans.
-- **329 entries in the catalog:** games, Discord and Telegram bots, databases, websites and services.
-- **Survives power cuts:** it repairs damaged worlds and files, then turns your servers back on by itself.
+- **329 entries in the catalog:** 200 games, plus bots, websites, databases, services and voice chat. Pick one, and the panel downloads it and sets it up.
+- **Your own programs** in Node.js, Python, Go, Rust, PHP, Java and seven more languages, uploaded or taken from Git.
+- **Something not in the catalog?** *Custom command* starts any Linux program.
+- **Survives power cuts:** it repairs damaged files, then turns back on whatever was running.
 - **Automatic backups** on the disk you choose, with a second copy on another one.
 - **Files, schedules, permissions for friends, Discord alerts** and computer maintenance.
+- **Something extra for Minecraft:** every kind of server with the right Java version, plugins and mods from Modrinth, Hangar, SpigotMC and CurseForge, players' inventories and stats, and updates that undo themselves if the server doesn't start.
 
 ![The servers page](docs/img/server.webp)
 
-![A player's page, with inventory and stats](docs/img/giocatore.webp)
+![The console of a Discord bot](docs/img/console.webp)
 
 ## One computer or many
 
