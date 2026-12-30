@@ -68,7 +68,15 @@ Il pannello risponde solo alla rete di casa finché non lo apri. Servono un nome
 
     sudo molihost-fuori apri casa.example.net 25571
 
-Da fuori entra solo chi ha i due passaggi, le chiavi API non valgono, e i file del computer, i dischi, il riavvio e gli aggiornamenti restano comandabili solo da casa (si cambia in Amministrazione, Impostazioni). Per richiudere: `sudo molihost-fuori chiudi`.
+Da fuori la password non basta mai: serve anche un codice, dall'app sul telefono o per email. Le chiavi API non valgono, e i file del computer, i dischi, il riavvio e gli aggiornamenti restano comandabili solo da casa (si cambia in Amministrazione, Impostazioni). Per richiudere: `sudo molihost-fuori chiudi`.
+
+### Dare accesso a qualcuno
+
+*Amministrazione, Utenti, Nuovo utente* ti dà un link. Chi lo apre, da qualunque posto, sceglie la sua password e il secondo passaggio, ed è dentro. Vale una volta e dura tre giorni. Se qualcuno resta fuori o perde il telefono, dallo stesso menu ne prepari un altro: *Manda un link d'accesso*. Chi ha provato a entrare da fuori senza secondo passaggio si vede nell'elenco.
+
+### Codici e inviti per email
+
+In *Impostazioni, Posta* colleghi una casella (Gmail, iCloud, Brevo o un'altra): il pannello la prova prima di salvarla. Da lì in poi manda gli inviti, e l'email può fare da secondo passaggio, anche di riserva quando non hai il telefono. Con Gmail serve una [password per le app](https://myaccount.google.com/apppasswords), non quella solita.
 
 ### Se cambia l'indirizzo di casa
 
@@ -117,4 +125,4 @@ Da uno script si manda un comando a un server con `sudo molihost comando <server
 
 ## Se resti chiuso fuori
 
-Se perdi la password, o il telefono dei due passaggi: `sudo molihost rientra <utente>` crea una password nuova e toglie i due passaggi.
+Se perdi la password, o il telefono dei due passaggi, fatti mandare un link d'accesso nuovo. Se amministri tu: `sudo molihost rientra <utente>` crea una password nuova e toglie i due passaggi.

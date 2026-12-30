@@ -60,7 +60,15 @@ The panel only answers on your home network until you open it. You need a name t
 
     sudo molihost-remote open home.example.net 25571
 
-From outside, only people with two-step login can get in, API keys don't work, and the computer's files, disks, restart and updates can only be controlled from home (you can change this in Administration, Settings). To close it again: `sudo molihost-remote close`.
+From outside, the password is never enough: it also takes a code, from a phone app or by email. API keys don't work, and the computer's files, disks, restart and updates can only be controlled from home (you can change this in Administration, Settings). To close it again: `sudo molihost-remote close`.
+
+### Giving someone access
+
+*Administration, Users, New user* gives you a link. Whoever opens it, from anywhere, chooses their own password and second step, and is in. It works once and lasts three days. If someone is locked out or lost their phone, the same menu makes a new one: *Send an access link*. People who tried from outside without a second step show up in the list.
+
+### Codes and invites by email
+
+In *Settings, Mail* connect a mailbox (Gmail, iCloud, Brevo or any other): the panel tries it before saving. From then on it can send invites, and an email can be the second step, even as a spare when the phone isn't at hand. With Gmail you need an [app password](https://myaccount.google.com/apppasswords), not your usual one.
 
 ### If your home address changes
 
@@ -84,7 +92,7 @@ Administration, System. **Update** downloads the new version from GitHub, checks
 
 `sudo molihost` lists the commands: `list`, `start`, `stop`, `restart`, `send <server> <command>` and others.
 
-Locked out, or lost the phone with your codes? `sudo molihost recover <user>` creates a new password and turns off two-step login.
+Locked out, or lost the phone with your codes? Ask for a new access link. If you're the one running the panel, `sudo molihost recover <user>` creates a new password and turns off two-step login.
 
 | On the server | What it holds |
 | --- | --- |
